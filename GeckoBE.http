@@ -1,0 +1,6 @@
+@GeckoBE_HostAddress = http://localhost:5219
+
+GET {{GeckoBE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
